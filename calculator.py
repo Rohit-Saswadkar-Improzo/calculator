@@ -34,8 +34,8 @@ def main():
             continue
 
         result = calculator(a, b, operation)
-        print(f"Result: {result234567890-}\n")
-
+        print(f"Result: {result}\n")
+        print("Type 'q' to quit or continue with another cal culation.\n")
 
 if __name__ == "__main__":
     main()
